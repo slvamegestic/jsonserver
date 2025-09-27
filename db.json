@@ -1,0 +1,33 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "checkusername": {
+    "isDuplicate": false
+  },
+  "getcity": [
+  {
+   "label": "City 1","value":"one"
+  },
+  {
+    "label": "City 2","value":"two"
+  },
+  {
+  "label": "City 3","value":"three"
+  }
+]
+}
